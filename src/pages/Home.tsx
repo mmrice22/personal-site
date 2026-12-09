@@ -1,7 +1,16 @@
+import profileImage from "../assets/me.jpg";
+
 function Home() {
   return (
-    <div className="home-container">
-      <section>
+    <div className="container">
+      <section className="main">
+        <img
+          src={profileImage}
+          className="base"
+          width="170"
+          height="179"
+          alt="Melissa"
+        />
         <h1>Melissa Rice</h1>
         <h2>Frontend Engineer</h2>
         <p>
