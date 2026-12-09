@@ -1,18 +1,18 @@
 :root {
-  --text: #C97B5F;
-  --text-h: #9CAF88;
-  --bg: #F4EDE0;
+  --text: #c97b5f;
+  --text-h: #9caf88;
+  --bg: #f4ede0;
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
-  --accent:  #7E3730;
+  --accent: #7e3730;
   --accent-bg: rgba(230, 92, 12, 0.1);
   --accent-border: rgba(230, 92, 12, 0.095);
   /* --social-bg: rgba(244, 243, 236, 0.5);
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px; */
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
@@ -30,14 +30,14 @@
   } */
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
   :root {
-    --text: #7E3730;
-    --text-h: #C97B5F;
-    --bg: #1A1A1A;
+    --text: #7e3730;
+    --text-h: #c97b5f;
+    --bg: #1a1a1a;
     --border: #2e303a;
     --code-bg: #1f2028;
-    --accent: #2D4A2D;
+    --accent: #2d4a2d;
     --accent-bg: rgb(158, 205, 158);
     --accent-border: rgba(70, 98, 70, 0.599);
     /* --social-bg: rgba(47, 48, 58, 0.5);
@@ -70,13 +70,13 @@ h1,
 h2 {
   font-family: var(--heading);
   font-weight: 500;
-  color: var(--text-h);
 }
 
 h1 {
   font-size: 56px;
   letter-spacing: -1.68px;
   margin: 32px 0;
+  color: var(--text-h);
   @media (max-width: 1024px) {
     font-size: 36px;
     margin: 20px 0;
@@ -87,6 +87,7 @@ h2 {
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
+  color: var(--accent);
   @media (max-width: 1024px) {
     font-size: 20px;
   }
