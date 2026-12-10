@@ -1,42 +1,81 @@
 .navbar {
-  background-color: #9caf88;
+  background-color: #ffffff;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
 }
 
 .navbar-container {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1100px;
+  padding: 0 24px;
 }
 
-.menu-icon {
-  display: none;
+.navbar-logo {
+  color: #111;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
 }
 
 .nav-menu {
   display: flex;
-  flex-direction: row;
   list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
 }
 
 .nav-link {
-  color: #7e3730;
+  color: #444;
   text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
 }
 
+.nav-link:hover,
+.nav-link.active {
+  color: #0070f3; /* Highlight color for hover & active route */
+}
+
+.menu-icon {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Mobile Breakpoint */
 @media screen and (max-width: 768px) {
-  .navbar-container {
-    display: flex;
-    justify-content: space-between;
+  .menu-icon {
+    display: block;
+    color: #0070f3;
   }
+
   .nav-menu {
-    display: none;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 70px;
+    left: -100%;
+    background-color: #ffffff;
+    padding: 1rem 0;
+    text-align: center;
+    transition: left 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
   }
 
   .nav-menu.active {
-    display: block;
-  }
-
-  .menu-icon {
-    display: block;
-    height: fit-content;
+    left: 0;
   }
 }
