@@ -28,6 +28,15 @@
     justify-content: space-between;
   }
   .nav-menu {
-    flex-direction: column;
+    display: none;
+  }
+
+  .nav-menu.active {
+    display: block;
+  }
+
+  .menu-icon {
+    display: block;
+    height: fit-content;
   }
 }

@@ -37,7 +37,6 @@ function Navbar() {
             </NavLink>
           </li>
         </ul>
-
         <button
           className="menu-icon"
           onClick={toggleMenu}
