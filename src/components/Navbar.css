@@ -67,15 +67,15 @@
     width: 100%;
     position: absolute;
     top: 70px;
-    left: -100%;
+    right: -100%;
     background-color: #ffffff;
     padding: 1rem 0;
     text-align: center;
-    transition: left 0.3s ease;
+    transition: right 0.3s ease;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
   }
 
   .nav-menu.active {
-    left: 0;
+    right: 0;
   }
 }
