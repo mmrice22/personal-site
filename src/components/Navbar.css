@@ -1,0 +1,12 @@
+.navbar {
+  background-color: #9caf88;
+}
+
+.nav-menu {
+  list-style: none;
+}
+
+.nav-link {
+  color: #7e3730;
+  text-decoration: none;
+}
