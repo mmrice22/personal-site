@@ -11,7 +11,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="navbar-container">
-        <NavLink to="/" className="nav-link" onClick={closeMenu}>
+        <NavLink to="/" className="navbar-logo" onClick={closeMenu}>
           Mels Navbar
         </NavLink>
 
