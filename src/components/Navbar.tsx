@@ -14,7 +14,8 @@ function Navbar() {
         <NavLink to="/" className="nav-link" onClick={closeMenu}>
           Mels Navbar
         </NavLink>
-        <ul className="nav-menu">
+
+        <ul className={menuOpen ? "nav-menu active" : "nav-menu"}>
           <li className="nav-item">
             <NavLink to="/" className="nav-link" onClick={closeMenu}>
               Home
@@ -36,6 +37,14 @@ function Navbar() {
             </NavLink>
           </li>
         </ul>
+
+        <button
+          className="menu-icon"
+          onClick={toggleMenu}
+          aria-label="Toggle navigation"
+        >
+          {menuOpen ? "✕" : "☰"}
+        </button>
       </div>
     </nav>
   );
