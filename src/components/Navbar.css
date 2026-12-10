@@ -2,11 +2,32 @@
   background-color: #9caf88;
 }
 
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.menu-icon {
+  display: none;
+}
+
 .nav-menu {
+  display: flex;
+  flex-direction: row;
   list-style: none;
 }
 
 .nav-link {
   color: #7e3730;
   text-decoration: none;
+}
+
+@media screen and (max-width: 768px) {
+  .navbar-container {
+    display: flex;
+    justify-content: space-between;
+  }
+  .nav-menu {
+    flex-direction: column;
+  }
 }
