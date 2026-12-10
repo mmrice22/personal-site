@@ -1,12 +1,27 @@
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { NavLink } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [isResizing, setIsResizing] = useState(false);
+  const resizeTimer = useRef(null);
 
   const toggleMenu = () => setMenuOpen(!menuOpen);
   const closeMenu = () => setMenuOpen(false);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsResizing(true);
+      clearTimeout(resizeTimer.current);
+      resizeTimer.current = setTimeout(() => {
+        setIsResizing(false);
+      }, 200);
+    };
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
 
   return (
     <nav className="navbar">
@@ -15,7 +30,11 @@ function Navbar() {
           Mels Navbar
         </NavLink>
 
-        <ul className={menuOpen ? "nav-menu active" : "nav-menu"}>
+        <ul
+          className={`nav-menu ${menuOpen ? "active" : ""} ${
+            isResizing ? "no-transition" : ""
+          }`}
+        >
           <li className="nav-item">
             <NavLink to="/" className="nav-link" onClick={closeMenu}>
               Home
