@@ -4,5 +4,9 @@ type ButtonProps = {
 };
 
 export default function Button({ text, onClick }: ButtonProps) {
-  return <button onClick={onClick}>{text}</button>;
+  return (
+    <button type="button" className="btn" onClick={onClick}>
+      {text}
+    </button>
+  );
 }
