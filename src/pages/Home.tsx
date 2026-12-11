@@ -29,12 +29,14 @@ function Home() {
         <div className="btn-container">
           <Button
             text={"Download Resume"}
+            variant={"primary"}
             onClick={() => {
               console.log("Clicked");
             }}
           ></Button>
           <Button
             text={"Experience"}
+            variant={"secondary"}
             onClick={() => {
               navigate("/experience");
             }}
