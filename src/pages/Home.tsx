@@ -1,6 +1,7 @@
 import profileImage from "../assets/me.jpg";
 import Button from "../components/Button";
 import { useNavigate } from "react-router-dom";
+import SocialLinks from "../components/SocialLinks";
 
 function Home() {
   const navigate = useNavigate();
@@ -41,6 +42,11 @@ function Home() {
               navigate("/experience");
             }}
           ></Button>
+        </div>
+      </section>
+      <section className="socials">
+        <div className="socials-container">
+          <SocialLinks />
         </div>
       </section>
     </div>
