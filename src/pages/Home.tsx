@@ -1,4 +1,5 @@
 import profileImage from "../assets/me.jpg";
+import Button from "../components/Button";
 
 function Home() {
   return (
@@ -22,6 +23,7 @@ function Home() {
             delivering exceptional digital features at Ford Motor Company.
           </p>
         </div>
+        <Button></Button>
       </section>
     </div>
   );
