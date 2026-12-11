@@ -61,7 +61,7 @@ function Navbar() {
           onClick={toggleMenu}
           aria-label="Toggle navigation"
         >
-          {menuOpen ? "✕" : "☰"}
+          ☰
         </button>
       </div>
     </nav>
