@@ -41,8 +41,8 @@ function Navbar() {
             </NavLink>
           </li>
           <li className="nav-item">
-            <NavLink to="/about" className="nav-link" onClick={closeMenu}>
-              About
+            <NavLink to="/experience" className="nav-link" onClick={closeMenu}>
+              Experience
             </NavLink>
           </li>
           <li className="nav-item">

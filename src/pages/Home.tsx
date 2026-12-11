@@ -36,7 +36,7 @@ function Home() {
           <Button
             text={"Experience"}
             onClick={() => {
-              navigate("/about");
+              navigate("/experience");
             }}
           ></Button>
         </div>
