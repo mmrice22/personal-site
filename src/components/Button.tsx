@@ -1,3 +1,8 @@
-export default function Button() {
-  return <button>Im a button</button>;
+type ButtonProps = {
+  text: string;
+  onClick?: React.MouseEventHandler<HTMLButtonElement>;
+};
+
+export default function Button({ text, onClick }: ButtonProps) {
+  return <button onClick={onClick}>{text}</button>;
 }
