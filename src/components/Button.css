@@ -16,7 +16,6 @@
     color;
 }
 
-/* Keyboard accessibility focus ring */
 .btn:focus-visible {
   outline: 3px solid #93c5fd;
   outline-offset: 2px;
@@ -27,7 +26,6 @@
   transform: scale(0.98);
 }
 
-/* Primary variant (high emphasis) */
 .btn--primary {
   background-color: #2563eb;
   color: #ffffff;
@@ -37,7 +35,6 @@
   background-color: #1d4ed8;
 }
 
-/* Secondary variant (medium/low emphasis) */
 .btn--secondary {
   background-color: transparent;
   color: #2563eb;
