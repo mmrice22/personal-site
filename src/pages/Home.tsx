@@ -1,7 +1,10 @@
 import profileImage from "../assets/me.jpg";
 import Button from "../components/Button";
+import { useNavigate } from "react-router-dom";
 
 function Home() {
+  const navigate = useNavigate();
+
   return (
     <div className="container">
       <section className="main">
@@ -33,7 +36,7 @@ function Home() {
           <Button
             text={"Experience"}
             onClick={() => {
-              console.log("Clicked");
+              navigate("/about");
             }}
           ></Button>
         </div>
