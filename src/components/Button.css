@@ -1,0 +1,49 @@
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1.25rem;
+  /* font-family: inherit; */
+  /* font-size: 0.95rem; */
+  /* font-weight: 600; */
+  /* line-height: 1.2; */
+  border-radius: 0.625rem;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color;
+}
+
+/* Keyboard accessibility focus ring */
+.btn:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* Subtle click feedback */
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* Primary variant (high emphasis) */
+.btn--primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background-color: #1d4ed8;
+}
+
+/* Secondary variant (medium/low emphasis) */
+.btn--secondary {
+  background-color: transparent;
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn--secondary:hover {
+  background-color: #eff6ff;
+}
