@@ -2,7 +2,7 @@ import githubImg from "../assets/github.png";
 import linkedInImg from "../assets/linkedin.png";
 import "./SocialLinks.css";
 
-export default function SocialLinks({}) {
+export default function SocialLinks() {
   return (
     <div className="socials-container">
       <a
