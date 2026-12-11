@@ -23,12 +23,20 @@ function Home() {
             delivering exceptional digital features at Ford Motor Company.
           </p>
         </div>
-        <Button
-          text={"Im a button"}
-          onClick={() => {
-            console.log("Clicked");
-          }}
-        ></Button>
+        <div className="btn-container">
+          <Button
+            text={"Download Resume"}
+            onClick={() => {
+              console.log("Clicked");
+            }}
+          ></Button>
+          <Button
+            text={"Experience"}
+            onClick={() => {
+              console.log("Clicked");
+            }}
+          ></Button>
+        </div>
       </section>
     </div>
   );
