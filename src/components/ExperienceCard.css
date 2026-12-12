@@ -1,0 +1,15 @@
+.tech-pills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: balance;
+  gap: 5px;
+}
+
+.tech-pill-item {
+  display: flex;
+  padding: 0.25rem 0.75rem;
+  border: 2px red solid;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+}
