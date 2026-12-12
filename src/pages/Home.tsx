@@ -5,6 +5,14 @@ import SocialLinks from "../components/SocialLinks";
 
 function Home() {
   const navigate = useNavigate();
+  const handleDownload = () => {
+    const link = document.createElement("a");
+    link.href = "/resume.pdf";
+    link.download = "Melissa_Rice_Resume.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.removeChild(link);
+  };
 
   return (
     <div className="container">
@@ -31,9 +39,7 @@ function Home() {
           <Button
             text={"Download Resume"}
             variant={"primary"}
-            onClick={() => {
-              console.log("Clicked");
-            }}
+            onClick={handleDownload}
           ></Button>
           <Button
             text={"Experience"}
