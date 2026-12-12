@@ -50,11 +50,6 @@ function Navbar() {
               Projects
             </NavLink>
           </li>
-          <li className="nav-item">
-            <NavLink to="/contact" className="nav-link" onClick={closeMenu}>
-              Contact
-            </NavLink>
-          </li>
         </ul>
         <button
           className="menu-icon"
