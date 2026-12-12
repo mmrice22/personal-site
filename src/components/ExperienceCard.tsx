@@ -1,21 +1,32 @@
 import "./ExperienceCard.css";
 
-export default function ExperienceCard() {
+type ExperinceCardProps = {
+  timeline: string;
+  title: string;
+  description: string;
+  tech: string[];
+};
+
+export default function ExperienceCard({
+  timeline,
+  title,
+  description,
+  tech,
+}: ExperinceCardProps) {
   return (
     <>
       <div className="work-card">
-        <span className="timeline">June 2022 - present</span>
-        <h3>Software Engineer</h3>
-        <p>
-          Leads the development and delivery of multiple frontend features,
-          ensuring scalable, high quality, and maintainable solutions for the
-          Subscriptions platform
-        </p>
+        <span className="timeline">{timeline}</span>
+        <h3>{title}</h3>
+        <p>{description}</p>
         <div className="tech-pills">
-          <span className="tech-pill-item">JavaScript</span>
-          <span className="tech-pill-item">TypeScript</span>
-          <span className="tech-pill-item">React</span>
-          <span className="tech-pill-item">Nest.js</span>
+          {tech.map((skill) => {
+            return (
+              <span key={skill} className="tech-pill-item">
+                {skill}
+              </span>
+            );
+          })}
         </div>
       </div>
     </>
