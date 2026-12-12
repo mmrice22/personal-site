@@ -3,12 +3,12 @@ import ExperienceCard from "../components/ExperienceCard";
 export default function Experience() {
   return (
     <>
-      <section className="main">
-        <div className="experience-container">
+      <div className="container">
+        <section className="main">
           <h1>Experience</h1>
           <ExperienceCard />
-        </div>
-      </section>
+        </section>
+      </div>
     </>
   );
 }
