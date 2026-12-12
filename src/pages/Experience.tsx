@@ -26,6 +26,12 @@ export default function Experience() {
             description="Focused on building, configuring, and testing technical solutions for multiple clients under senior guidance. Collaborated with another technical consultant, delivering custom logic within a WordPress site 6 months ahead of schedule."
             tech={["JavaScript", "React", "AEM", "WordPress", "PHP"]}
           />
+          <ExperienceCard
+            timeline="February 2019 - January 2020"
+            title="Co-Founder at Maple Medical Marketing"
+            description="Responsible for analyzing, reviewing and implementing WordPress sites that were optimized to be picked up by search engines for various veterinary clinics in the metro Detroit area."
+            tech={["WordPress", "PHP"]}
+          />
         </section>
       </div>
     </>
