@@ -5,6 +5,7 @@ import SocialLinks from "../components/SocialLinks";
 
 function Home() {
   const navigate = useNavigate();
+
   const handleDownload = () => {
     const link = document.createElement("a");
     link.href = "/resume.pdf";
