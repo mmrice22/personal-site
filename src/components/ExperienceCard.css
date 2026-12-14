@@ -20,7 +20,6 @@
 
 .exp-link[href]:hover .work-card {
   background-color: #1a112b;
-  /* cursor: pointer; */
 }
 
 .work-card:hover h3 {
