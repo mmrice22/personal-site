@@ -1,10 +1,16 @@
+.exp-link {
+  text-decoration: none;
+  color: inherit;
+}
+
 .work-card {
   border: 1px #2e303a solid;
   border-radius: 0.625rem;
   padding: 0.5rem 0;
   margin-bottom: 0.5rem;
 }
-.work-card:hover {
+
+.exp-link[href]:hover .work-card {
   background-color: #1a112b;
   cursor: pointer;
 }
