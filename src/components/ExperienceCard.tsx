@@ -18,7 +18,7 @@ export default function ExperienceCard({
       <div className="work-card">
         <span className="timeline">{timeline}</span>
         <h3>{title}</h3>
-        <p>{description}</p>
+        <p className="exp-desc">{description}</p>
         <div className="tech-pills">
           {tech.map((skill) => {
             return (
