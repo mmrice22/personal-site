@@ -3,10 +3,6 @@
   align-items: center;
   justify-content: center;
   padding: 0.625rem 1.25rem;
-  /* font-family: inherit; */
-  /* font-size: 0.95rem; */
-  /* font-weight: 600; */
-  /* line-height: 1.2; */
   border-radius: 0.625rem;
   border: 2px solid transparent;
   cursor: pointer;
@@ -27,20 +23,20 @@
 }
 
 .btn--primary {
-  background-color: #2563eb;
+  background-color: #8109e9;
   color: #ffffff;
 }
 
 .btn--primary:hover {
-  background-color: #1d4ed8;
+  background-color: #b988f9;
 }
 
 .btn--secondary {
   background-color: transparent;
-  color: #2563eb;
-  border-color: #2563eb;
+  color: #b988f9;
+  border-color: #8109e9;
 }
 
 .btn--secondary:hover {
-  background-color: #eff6ff;
+  background-color: #1e162e;
 }
