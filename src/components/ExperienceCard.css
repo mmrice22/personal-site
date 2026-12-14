@@ -1,4 +1,12 @@
+.work-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .exp-link {
+  margin: 0 auto;
+  width: 50vw;
   text-decoration: none;
   color: inherit;
 }
@@ -12,7 +20,7 @@
 
 .exp-link[href]:hover .work-card {
   background-color: #1a112b;
-  cursor: pointer;
+  /* cursor: pointer; */
 }
 
 .work-card:hover h3 {
@@ -27,7 +35,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  flex-wrap: balance;
+  flex-wrap: wrap;
   gap: 0.5rem;
   margin: 0.5rem;
 }
@@ -39,4 +47,10 @@
   color: #e866ff;
   border-radius: 1rem;
   font-size: 0.75rem;
+}
+
+@media screen and (max-width: 768px) {
+  .exp-link {
+    width: 100%;
+  }
 }
