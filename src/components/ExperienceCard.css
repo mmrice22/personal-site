@@ -15,7 +15,7 @@
   border: 1px #2e303a solid;
   border-radius: 0.625rem;
   padding: 0.5rem 0;
-  margin-bottom: 0.5rem;
+  margin-bottom: 1rem;
 }
 
 .exp-link[href]:hover .work-card {
