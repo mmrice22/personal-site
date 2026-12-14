@@ -4,6 +4,14 @@
   padding: 0.5rem 0;
   margin-bottom: 0.5rem;
 }
+.work-card:hover {
+  background-color: #1a112b;
+  cursor: pointer;
+}
+
+.work-card:hover h3 {
+  color: #8109e9;
+}
 
 .tech-pills {
   display: flex;
