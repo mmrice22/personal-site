@@ -1,13 +1,12 @@
 .navbar {
-  background-color: #ffffff;
+  background-color: #0f0a19;
   height: 70px;
   display: flex;
   justify-content: center;
   align-items: center;
   position: sticky;
   top: 0;
-  /* z-index: 999; */
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid #2e303a;
   overflow-x: clip;
 }
 
@@ -21,10 +20,15 @@
 }
 
 .navbar-logo {
-  color: #111;
+  color: #e2e8f0;
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
+}
+
+.navbar-logo:hover {
+  color: #8109e9;
+  transition: color 0.2s ease;
 }
 
 .nav-menu {
@@ -36,7 +40,7 @@
 }
 
 .nav-link {
-  color: #444;
+  color: #e2e8f0;
   text-decoration: none;
   font-weight: 500;
   transition: color 0.2s ease;
@@ -44,7 +48,7 @@
 
 .nav-link:hover,
 .nav-link.active {
-  color: #0070f3; /* Highlight color for hover & active route */
+  color: #8109e9; /* Highlight color for hover & active route */
 }
 
 .menu-icon {
@@ -59,7 +63,7 @@
 @media screen and (max-width: 768px) {
   .menu-icon {
     display: block;
-    color: #0070f3;
+    color: #e2e8f0;
   }
 
   .nav-menu {
@@ -69,12 +73,13 @@
     position: absolute;
     top: 70px;
     right: 0;
-    background-color: #ffffff;
+    background-color: #0f0a19;
     padding: 1rem 0;
     text-align: center;
     transform: translateX(100%);
     transition: transform 0.3s ease;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border-top: 1px solid #2e303a;
+    border-bottom: 1px solid #2e303a;
   }
 
   .nav-menu.active {
