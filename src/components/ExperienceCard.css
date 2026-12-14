@@ -13,12 +13,17 @@
   color: #8109e9;
 }
 
+.exp-desc {
+  margin: 0.5rem;
+}
+
 .tech-pills {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: balance;
-  gap: 5px;
+  gap: 0.5rem;
+  margin: 0.5rem;
 }
 
 .tech-pill-item {
