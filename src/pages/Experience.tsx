@@ -19,12 +19,14 @@ export default function Experience() {
               "Jest",
               "Playwright",
             ]}
+            href="https://www.ford.com/"
           />
           <ExperienceCard
             timeline="June 2021 - June 2022"
             title="Associate Technical Consultant at Perficient"
             description="Focused on building, configuring, and testing technical solutions for multiple clients under senior guidance. Collaborated with another technical consultant, delivering custom logic within a WordPress site 6 months ahead of schedule."
             tech={["JavaScript", "React", "AEM", "WordPress", "PHP"]}
+            href="https://www.perficient.com/"
           />
           <ExperienceCard
             timeline="February 2019 - January 2020"
