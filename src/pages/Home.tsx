@@ -17,7 +17,7 @@ function Home() {
 
   return (
     <div className="container">
-      <section className="main">
+      <section className="main home">
         <div className="hero-image">
           <img
             src={profileImage}
@@ -27,28 +27,30 @@ function Home() {
             alt="Melissa"
           />
         </div>
-        <div className="main-text">
-          <span className="greeting">Hi there &#x1F44B; I'm</span>
-          <h1>Melissa Rice</h1>
-          <h2>Frontend Engineer</h2>
-          <p>
-            I'm a professional software engineer with 5+ years of experience
-            delivering exceptional digital features at Ford Motor Company.
-          </p>
-        </div>
-        <div className="btn-container">
-          <Button
-            text={"Download Resume"}
-            variant={"primary"}
-            onClick={handleDownload}
-          ></Button>
-          <Button
-            text={"Experience"}
-            variant={"secondary"}
-            onClick={() => {
-              navigate("/experience");
-            }}
-          ></Button>
+        <div className="home-content">
+          <div className="main-text">
+            <span className="greeting">Hi there &#x1F44B; I'm</span>
+            <h1>Melissa Rice</h1>
+            <h2>Frontend Engineer</h2>
+            <p>
+              I'm a professional software engineer with 5+ years of experience
+              delivering exceptional digital features at Ford Motor Company.
+            </p>
+          </div>
+          <div className="btn-container">
+            <Button
+              text={"Download Resume"}
+              variant={"primary"}
+              onClick={handleDownload}
+            ></Button>
+            <Button
+              text={"Experience"}
+              variant={"secondary"}
+              onClick={() => {
+                navigate("/experience");
+              }}
+            ></Button>
+          </div>
         </div>
       </section>
       <section className="socials">
