@@ -43,7 +43,7 @@
 
 .profile-pic {
   border: 2px solid #2e303a;
-  border-radius: 50%;
+  border-radius: 0.625rem;
 }
 
 @media screen and (max-width: 768px) {
