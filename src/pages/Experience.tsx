@@ -9,7 +9,7 @@ export default function Experience() {
           <ExperienceCard
             timeline="June 2022 - present"
             title="Software Engineer at Ford Motor Company"
-            description="Leads the development and delivery of reusable front-end components in React for maximum performance across web browsers and an iOS/Android webview within the FordPass app for the Subscriptions platform team. Stepped in as acting Technical Program Manager (TPM) during leadership absences, driving cross functional alignment and keeping key deliverables on schedule. "
+            description="Leads the development and delivery of reusable front-end components in React for maximum performance across web browsers and an iOS/Android webview within the FordPass app for the Subscriptions platform team. Troubleshooting and debugging issues using Amplitude, Dynatrace and GCP logs to ensure smooth user experiences 24/7, supporting an average of 35,000+ visitors weekly in 25 different markets."
             tech={[
               "JavaScript",
               "TypeScript",
