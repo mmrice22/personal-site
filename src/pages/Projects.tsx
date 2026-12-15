@@ -10,8 +10,9 @@ export default function Projects() {
             <img src={officeGif} alt="Office Gif of Michael Grimacing" />
             <p>Personal projects coming soon &#x1F605;</p>
             <p>
-              Until then, enjoy some screenshots and recordings of my
-              professional work for Ford Motor Company &#x1FAE1;
+              Until then, if you own a Ford &#x1F697;, navigate to the
+              Subscriptions experience to see what I have helped build the last
+              5 years &#x1FAE1;
             </p>
           </div>
         </section>
