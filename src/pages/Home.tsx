@@ -1,4 +1,4 @@
-import profileImage from "../assets/me.jpeg";
+import profileImage from "../assets/me.png";
 import Button from "../components/Button";
 import { useNavigate } from "react-router-dom";
 import SocialLinks from "../components/SocialLinks";
