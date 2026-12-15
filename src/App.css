@@ -41,6 +41,11 @@
   margin-bottom: 0.5rem;
 }
 
+.profile-pic {
+  border: 2px solid #2e303a;
+  border-radius: 50%;
+}
+
 @media screen and (max-width: 768px) {
   .home {
     display: flex;
