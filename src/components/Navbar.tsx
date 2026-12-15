@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { NavLink } from "react-router-dom";
+import mIcon from "../assets/letter-m.png";
 import "./Navbar.css";
 
 function Navbar() {
@@ -27,7 +28,7 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-container">
         <NavLink to="/" className="navbar-logo" onClick={closeMenu}>
-          Mels Navbar
+          <img src={mIcon} className="icon-size-24" />
         </NavLink>
 
         <ul
