@@ -62,7 +62,7 @@ function Home() {
       <section className="about-section">
         <h2>Available for hire! &#x1F440;</h2>
         <p className="mb-1">
-          After delivering pixel-perfect user interfaces that has helped bring
+          After delivering pixel-perfect user interfaces that have helped bring
           in $1.6 million &#x1F4B8; in revenue on the Subscriptions platform
           this year, I'm looking for my next challenge! I take pride in creating
           clean, scalable code while having the determination and grit to
