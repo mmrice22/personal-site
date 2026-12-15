@@ -30,6 +30,17 @@
   }
 }
 
+.cursor-glow {
+  position: fixed;
+  pointer-events: none;
+  inset: 0;
+  background: radial-gradient(
+    600px circle at var(--x, 100%) var(--y, 100%),
+    rgba(116, 54, 224, 0.15),
+    transparent 80%
+  );
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #94a3b8;
