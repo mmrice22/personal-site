@@ -29,6 +29,18 @@
   margin-left: 1rem;
 }
 
+.about-section {
+  display: flex;
+  justify-content: flex-start;
+  margin: 1rem;
+  flex-direction: column;
+  text-align: left;
+}
+
+.mb-1 {
+  margin-bottom: 0.5rem;
+}
+
 @media screen and (max-width: 768px) {
   .home {
     display: flex;
