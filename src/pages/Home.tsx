@@ -1,4 +1,4 @@
-import profileImage from "../assets/me.jpg";
+import profileImage from "../assets/me.jpeg";
 import Button from "../components/Button";
 import { useNavigate } from "react-router-dom";
 import SocialLinks from "../components/SocialLinks";
@@ -21,10 +21,8 @@ function Home() {
         <div className="hero-image">
           <img
             src={profileImage}
-            className="base"
-            width="170"
-            height="179"
-            alt="Melissa"
+            className="profile-pic"
+            alt="Picture of Melissa"
           />
         </div>
         <div className="home-content">
