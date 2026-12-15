@@ -90,4 +90,9 @@
   .nav-menu.no-transition {
     transition: none;
   }
+
+  .icon-size-24 {
+    width: 24px;
+    height: 24px;
+  }
 }
