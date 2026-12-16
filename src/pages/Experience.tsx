@@ -6,9 +6,9 @@ export default function Experience() {
       <section className="main">
         <h1>Experience</h1>
         <ExperienceCard
-          timeline="June 2022 - present"
+          timeline="June 2022 - August 2026"
           title="Software Engineer at Ford Motor Company"
-          description="Leads the development and delivery of reusable front-end components with React for maximum performance across web browsers and an iOS/Android webview within the FordPass app for the Subscriptions platform team. Troubleshooting and debugging issues using Amplitude, Dynatrace and GCP logs to ensure smooth user experiences 24/7, supporting an average of 35,000+ visitors weekly in 25 different markets."
+          description="Led the development and delivery of reusable front-end components with React for maximum performance across web browsers and an iOS/Android webview within the FordPass app for the Subscriptions platform team. Diagnosed and resolved issues using Amplitude and GCP logs to ensure smooth user experiences 24/7, supporting an average of 35,000+ visitors weekly in 25 different markets world wide."
           tech={[
             "JavaScript",
             "TypeScript",
