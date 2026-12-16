@@ -7,7 +7,6 @@
   position: sticky;
   top: 0;
   border-bottom: 1px solid #2e303a;
-  overflow-x: clip;
 }
 
 .navbar-container {
@@ -72,19 +71,25 @@
     width: 100%;
     position: absolute;
     top: 70px;
-    right: 0;
+    left: 0;
     background-color: #0f0a19;
     padding: 1rem 0;
     text-align: center;
-    transform: translateX(100%);
-    transition: transform 0.3s ease;
+    transform: translateY(-100%);
+    visibility: hidden;
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease,
+      visibility 0.3s ease;
     border-top: 1px solid #2e303a;
     border-bottom: 1px solid #2e303a;
+    z-index: -1;
   }
 
   .nav-menu.active {
-    transform: translateX(0);
-    transition: transform 0.3s ease;
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
   }
 
   .nav-menu.no-transition {
