@@ -3,6 +3,7 @@ import "./ExperienceCard.css";
 type ExperinceCardProps = {
   timeline: string;
   title: string;
+  company: string;
   description: string;
   tech: string[];
   href?: string;
@@ -11,6 +12,7 @@ type ExperinceCardProps = {
 export default function ExperienceCard({
   timeline,
   title,
+  company,
   description,
   tech,
   href,
@@ -25,7 +27,8 @@ export default function ExperienceCard({
       >
         <div className="work-card">
           <span className="timeline">{timeline}</span>
-          <h3>{title}</h3>
+          <h2 className="mt-1">{title}</h2>
+          <span className="company">{company}</span>
           <p className="exp-desc">{description}</p>
           <div className="tech-pills">
             {tech.map((skill) => {
