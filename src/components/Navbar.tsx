@@ -6,7 +6,7 @@ import "./Navbar.css";
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [isResizing, setIsResizing] = useState(false);
-  const resizeTimer = useRef(null);
+  const resizeTimer = useRef<number | null>(null);
 
   const toggleMenu = () => setMenuOpen(!menuOpen);
   const closeMenu = () => setMenuOpen(false);
@@ -14,8 +14,10 @@ function Navbar() {
   useEffect(() => {
     const handleResize = () => {
       setIsResizing(true);
-      clearTimeout(resizeTimer.current);
-      resizeTimer.current = setTimeout(() => {
+      if (resizeTimer.current !== null) {
+        clearTimeout(resizeTimer.current);
+      }
+      resizeTimer.current = window.setTimeout(() => {
         setIsResizing(false);
       }, 200);
     };
