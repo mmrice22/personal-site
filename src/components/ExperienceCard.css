@@ -22,7 +22,7 @@
   background-color: #1a112b;
 }
 
-.work-card:hover h3 {
+.work-card:hover .company {
   color: #8109e9;
 }
 
