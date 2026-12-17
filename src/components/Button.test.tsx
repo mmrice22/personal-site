@@ -8,7 +8,7 @@ afterEach(() => {
   cleanup();
 });
 
-describe("Button", () => {
+describe("Button component tests", () => {
   it('renders the button text and has type="button"', () => {
     render(<Button text="Click Me" variant="primary" />);
 
