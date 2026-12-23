@@ -23,7 +23,7 @@ describe("ExperienceCard tests", () => {
     expect(
       screen.getByRole("heading", { name: "Software Engineer", level: 2 }),
     ).toBeInTheDocument();
-    expect(screen.getByText("Tech Corp")).toBeInTheDocument();
+    expect(screen.getByText("Ford Motor Company")).toBeInTheDocument();
     expect(
       screen.getByText(
         "Built scalable frontend features using React and TypeScript.",
